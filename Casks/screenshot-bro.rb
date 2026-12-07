@@ -1,6 +1,6 @@
 cask "screenshot-bro" do
-  version "4.29,173"
-  sha256 "ef4ec0bd9c1d5340d2bf727dd09918176e2887a23c38961d875f8d06b9214f58"
+  version "4.30,174"
+  sha256 "2c3f447694acc37b47b9dd6c6b68f8fd03d342c83b29a26f4dfe6063fce9651b"
 
   url "https://downloads.screenshotbro.app/ScreenshotBro-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Screenshot Bro"
